@@ -32,4 +32,4 @@ If you don't want to sync automatically in background, you can just call `syncFi
 
 ## Upload and download files manually
 
-If you don't want to sync automatically, you can call the methods for uploading and downloading by yourself. They are the same as `syncFiles()` uses. Please have a look at the documentation for more information.
+If you don't want to sync automatically, you can call the methods for uploading and downloading by yourself. They are the same as `syncFiles()` uses. Please have a look at the [documentation](http://redunda-java.sobotics.org) for more information.
